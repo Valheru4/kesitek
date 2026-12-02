@@ -306,6 +306,21 @@ h2 { font-size:clamp(32px,4vw,46px);line-height:1.2;letter-spacing:-1.8px; }
   .section { padding-top:75px;padding-bottom:75px; }
   .contact-box { padding:50px 15px; }
 }
+
+
+.app-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.app-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
  
  </style>
 </head>
@@ -367,7 +382,9 @@ h2 { font-size:clamp(32px,4vw,46px);line-height:1.2;letter-spacing:-1.8px; }
 
     <div class="app-grid">
       <article class="app-card">
-        <div class="app-icon purple">▣</div>
+        <div class="app-icon purple">
+            <img src="uygulama-icon.png" alt="App icon">
+        </div>
         <div class="app-category">PRIVACY & SECURITY</div>
         <h3>Securoom</h3>
         <p>Add an extra layer of protection to your personal data and enjoy greater privacy on your device.</p>
